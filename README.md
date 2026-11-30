@@ -1,23 +1,23 @@
 <img src="assets/header.svg" width="100%" alt="Usman Shakir — Data Science, Machine Learning and AI" />
 
-I'm **Usman Shakir**, a BS Data Science student at Dawood University of Engineering & Technology in Karachi. My data analytics internship experience at DevelopersHub includes cleaning datasets and exploring them with Python. I'm looking for internship opportunities in data analytics, machine learning, and AI.
+Hi, I'm **Usman**, a BS Data Science student at **DUET, Karachi**. At DevelopersHub, I worked on cleaning datasets and exploring them with Python. These days I’m building dashboards, experimenting with AI, and looking for a data or AI internship.
 
-## Featured projects
+[Connect on LinkedIn ↗](https://www.linkedin.com/in/usman-shakir7/)
 
-### [Credit Card Fraud Dashboard](https://github.com/Usmanshakir7/Credit-Card-Fraud-Detection-Dashboard)
+## Inside my fraud dashboard
 
-I used Power BI to explore 284,807 credit card transactions. The 0–49 amount range had the most fraud cases, while the 500–999 range had the highest fraud rate. The dashboard lets you filter transactions and compare both measures.
+[![Power BI executive overview showing transaction counts, fraud rates, and spending patterns](https://raw.githubusercontent.com/Usmanshakir7/Credit-Card-Fraud-Detection-Dashboard/main/screenshots/Screenshot%202026-11-27%20010151.png)](https://github.com/Usmanshakir7/Credit-Card-Fraud-Detection-Dashboard)
 
-### [RecallAI](https://github.com/Usmanshakir7/RecallAI)
+**Where does fraud show up most often?** Across 284,807 transactions, the 0–49 amount range had the most fraud cases. But a transaction in the 500–999 range had the highest observed chance of being fraudulent. That distinction is why I included both counts and rates in the dashboard.
 
-Our Open Agent Hackathon 2026 project turns meeting transcripts into decisions and action items. Users can look up earlier decisions and check a meeting participant’s commitments against their open tasks.
+[Explore the Power BI project ↗](https://github.com/Usmanshakir7/Credit-Card-Fraud-Detection-Dashboard)
 
-### [MedAssistAI](https://github.com/Usmanshakir7/MedAssist-AI)
+## AI projects
 
-A Streamlit app that organizes lab reports and explains results in English or Urdu for educational use. It uses Gemini to extract values from uploaded reports and SQLite to keep a history so users can chart the same test over time.
+| [![RecallAI project card](assets/project-recallai.svg)](https://github.com/Usmanshakir7/RecallAI) | [![MedAssistAI project card](assets/project-medassistai.svg)](https://github.com/Usmanshakir7/MedAssist-AI) |
+| --- | --- |
+| **What did we decide last meeting?** Our hackathon app pulls decisions and action items from transcripts and lets users look up earlier commitments. | **How has this lab value changed?** My Streamlit app turns uploaded reports into charts and offers educational explanations in English and Urdu. |
 
-## Tools I use
+## My toolkit
 
-Python · SQL · pandas · NumPy · scikit-learn · Power BI · Streamlit · Git
-
-[Connect with me on LinkedIn](https://www.linkedin.com/in/usman-shakir7/)
+<img src="assets/skills.svg" width="100%" alt="Programming and analysis tools including Python, SQL, pandas, NumPy, scikit-learn, Matplotlib, Seaborn, Streamlit and Git" />
