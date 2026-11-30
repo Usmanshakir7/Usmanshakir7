@@ -1,8 +1,10 @@
 <img src="assets/header.svg" width="100%" alt="Usman Shakir — Data Science, Machine Learning and AI" />
 
-Hi, I'm **Usman**, a BS Data Science student at **DUET, Karachi**. At DevelopersHub, I worked on cleaning datasets and exploring them with Python. These days I’m building dashboards, experimenting with AI, and looking for a data or AI internship.
+Hi, I'm **Usman**, a BS Data Science student at **Dawood University of Engineering & Technology (DUET), Karachi**. At DevelopersHub, I used Python to clean datasets and explore patterns. I enjoy digging into using Power BI to answer questions like this one from my fraud dashboard. Which transaction amounts have the most fraud cases, and which have the highest fraud rate?
 
-[Connect on LinkedIn ↗](https://www.linkedin.com/in/usman-shakir7/)
+I also build AI tools. For a hackathon, my team built **RecallAI** to help people find decisions and action items in meeting transcripts. I’m looking for a **data analytics or AI internship** where I can work with real datasets and learn from an experienced team.
+
+<a href="https://www.linkedin.com/in/usman-shakir7/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/linkedin/linkedin-original.svg" width="20" height="20" align="center" alt="LinkedIn" /> Connect on LinkedIn</a>
 
 ## Featured projects
 
