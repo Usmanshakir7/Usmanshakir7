@@ -1,71 +1,23 @@
-<div align="center">
+<img src="assets/header.svg" width="100%" alt="Usman Shakir — Data Science, Machine Learning and AI" />
 
-<img src="assets/header.svg" width="100%" alt="Usman Shakir - Data Science, Machine Learning, AI" />
+I'm **Usman Shakir**, a BS Data Science student at Dawood University of Engineering & Technology in Karachi. My data analytics internship experience at DevelopersHub includes cleaning datasets and exploring them with Python. I'm looking for internship opportunities in data analytics, machine learning, and AI.
 
-<br/>
+## Featured projects
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/usman-shakir7/)
-[![GitHub](https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Usmanshakir7)
+### [Credit Card Fraud Dashboard](https://github.com/Usmanshakir7/Credit-Card-Fraud-Detection-Dashboard)
 
-</div>
+I used Power BI to explore 284,807 credit card transactions. The 0–49 amount range had the most fraud cases, while the 500–999 range had the highest fraud rate. The dashboard lets you filter transactions and compare both measures.
 
-<img src="assets/divider.svg" width="100%" alt="" />
+### [RecallAI](https://github.com/Usmanshakir7/RecallAI)
 
-## About Me
+Our Open Agent Hackathon 2026 project turns meeting transcripts into decisions and action items. Users can look up earlier decisions and check a meeting participant’s commitments against their open tasks.
 
-I'm a **BS Data Science student** at **Dawood University of Engineering & Technology (DUET), Karachi**, and a **Data Science & Analytics Intern** at **DevelopersHub Corporation**.
+### [MedAssistAI](https://github.com/Usmanshakir7/MedAssist-AI)
 
-I work with data to find patterns, build models, and create tools that are simple to use. I'm especially interested in **AI, Machine Learning, and Educational Technology**.
+A Streamlit app that organizes lab reports and explains results in English or Urdu for educational use. It uses Gemini to extract values from uploaded reports and SQLite to keep a history so users can chart the same test over time.
 
-<div align="center">
-<img src="assets/terminal.svg" width="100%" alt="Terminal animation" />
-</div>
+## Tools I use
 
-<img src="assets/divider.svg" width="100%" alt="" />
+Python · SQL · pandas · NumPy · scikit-learn · Power BI · Streamlit · Git
 
-## Tech Universe
-
-<div align="center">
-<img src="assets/orbit.svg" width="80%" alt="Animated map of my tech stack" />
-<br/><br/>
-<img src="assets/skills.svg" width="100%" alt="Skills and tools" />
-</div>
-
-<img src="assets/divider.svg" width="100%" alt="" />
-
-## Learning Path
-
-<div align="center">
-<img src="assets/roadmap.svg" width="100%" alt="Learning path: Foundations, Data Analysis, Machine Learning, Deep Learning, Portfolio" />
-</div>
-
-<img src="assets/divider.svg" width="100%" alt="" />
-
-## Featured Projects
-
-<div align="center">
-<a href="https://github.com/Usmanshakir7"><img src="assets/project-recallai.svg" width="49%" alt="RecallAI" /></a>
-<a href="https://github.com/Usmanshakir7"><img src="assets/project-medassistai.svg" width="49%" alt="MedAssistAI" /></a>
-</div>
-
-<!-- TODO: replace both repository links above with the exact repo URLs -->
-
-<img src="assets/divider.svg" width="100%" alt="" />
-
-## Currently Working On
-
-- Machine Learning projects with real datasets
-- Deep Learning fundamentals
-- Data visualization and dashboards
-- Building my developer portfolio
-
-<img src="assets/divider.svg" width="100%" alt="" />
-
-## Let's Connect
-
-I'm open to talking about data science, AI projects, and collaboration.
-
-- LinkedIn: [usman-shakir7](https://www.linkedin.com/in/usman-shakir7/)
-- GitHub: [Usmanshakir7](https://github.com/Usmanshakir7)
-
-<img src="assets/footer.svg" width="100%" alt="Data is the new oil, and I'm learning how to refine it." />
+[Connect with me on LinkedIn](https://www.linkedin.com/in/usman-shakir7/)
