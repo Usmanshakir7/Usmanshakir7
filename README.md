@@ -4,20 +4,20 @@ Hi, I'm **Usman**, a BS Data Science student at **DUET, Karachi**. At Developers
 
 [Connect on LinkedIn ↗](https://www.linkedin.com/in/usman-shakir7/)
 
-## Inside my fraud dashboard
+## Featured projects
 
-[![Power BI executive overview showing transaction counts, fraud rates, and spending patterns](https://raw.githubusercontent.com/Usmanshakir7/Credit-Card-Fraud-Detection-Dashboard/main/screenshots/Screenshot%202026-11-27%20010151.png)](https://github.com/Usmanshakir7/Credit-Card-Fraud-Detection-Dashboard)
-
-**Where does fraud show up most often?** Across 284,807 transactions, the 0–49 amount range had the most fraud cases. But a transaction in the 500–999 range had the highest observed chance of being fraudulent. That distinction is why I included both counts and rates in the dashboard.
-
-[Explore the Power BI project ↗](https://github.com/Usmanshakir7/Credit-Card-Fraud-Detection-Dashboard)
-
-## AI projects
-
-| [![RecallAI project card](assets/project-recallai.svg)](https://github.com/Usmanshakir7/RecallAI) | [![MedAssistAI project card](assets/project-medassistai.svg)](https://github.com/Usmanshakir7/MedAssist-AI) |
-| --- | --- |
-| **What did we decide last meeting?** Our hackathon app pulls decisions and action items from transcripts and lets users look up earlier commitments. | **How has this lab value changed?** My Streamlit app turns uploaded reports into charts and offers educational explanations in English and Urdu. |
+<p align="center">
+  <a href="https://github.com/Usmanshakir7/RecallAI"><img src="assets/project-recallai.svg" width="48%" alt="RecallAI — extract decisions and action items from meeting transcripts" /></a>
+  <a href="https://github.com/Usmanshakir7/MedAssist-AI"><img src="assets/project-medassistai.svg" width="48%" alt="MedAssistAI — explore lab reports in English and Urdu" /></a>
+  <a href="https://github.com/Usmanshakir7/Credit-Card-Fraud-Detection-Dashboard"><img src="assets/project-credit-card.svg" width="48%" alt="Credit Card Fraud Dashboard — explore fraud counts and rates in Power BI" /></a>
+</p>
 
 ## My toolkit
 
 <img src="assets/skills.svg" width="100%" alt="Programming and analysis tools including Python, SQL, pandas, NumPy, scikit-learn, Matplotlib, Seaborn, Streamlit and Git" />
+
+## Contribution streak
+
+<p align="center">
+  <a href="https://github.com/Usmanshakir7?tab=overview#js-contribution-activity"><img src="https://streak-stats.demolab.com/?user=Usmanshakir7&amp;theme=github-dark-blue" alt="Usman Shakir’s current and longest GitHub contribution streaks" /></a>
+</p>
