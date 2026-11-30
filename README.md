@@ -1,8 +1,8 @@
 <img src="assets/header.svg" width="100%" alt="Usman Shakir — Data Science, Machine Learning and AI" />
 
-Hi, I'm **Usman**, a BS Data Science student at **Dawood University of Engineering & Technology (DUET), Karachi**. At DevelopersHub, I used Python to clean datasets and explore patterns. I enjoy digging into using Power BI to answer questions like this one from my fraud dashboard. Which transaction amounts have the most fraud cases, and which have the highest fraud rate?
+Hi, I'm **Usman**, a BS Data Science student at **Dawood University of Engineering & Technology (DUET), Karachi**. At DevelopersHub, I used Python to clean datasets and explore patterns. In my Power BI fraud dashboard, I explored which transaction amounts had the most fraud cases and which had the highest fraud rate.
 
-I also build AI tools. For a hackathon, my team built **RecallAI** to help people find decisions and action items in meeting transcripts. I’m looking for a **data analytics or AI internship** where I can work with real datasets and learn from an experienced team.
+I also build AI tools. For a hackathon, my team built **RecallAI** to help people find decisions and action items in meeting transcripts. I’m looking for **internships in data science, machine learning, or AI** where I can work with real datasets and learn from an experienced team.
 
 <a href="https://www.linkedin.com/in/usman-shakir7/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/linkedin/linkedin-original.svg" width="20" height="20" align="center" alt="LinkedIn" /> Connect on LinkedIn</a>
 
@@ -21,5 +21,5 @@ I also build AI tools. For a hackathon, my team built **RecallAI** to help peopl
 ## Contribution streak
 
 <p align="center">
-  <a href="https://github.com/Usmanshakir7?tab=overview#js-contribution-activity"><img src="https://streak-stats.demolab.com/?user=Usmanshakir7&amp;theme=github-dark-blue" alt="Usman Shakir’s current and longest GitHub contribution streaks" /></a>
+  <a href="https://github.com/Usmanshakir7?tab=overview#js-contribution-activity"><img src="https://streak-stats.demolab.com/?user=Usmanshakir7&amp;theme=github-dark-blue&amp;fire=58A6FF&amp;disable_animations=false" alt="Usman Shakir’s current and longest GitHub contribution streaks" /></a>
 </p>
